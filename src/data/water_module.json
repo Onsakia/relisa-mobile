@@ -1,0 +1,190 @@
+{
+  "module_name": "grp_water",
+  "module_label": "WATER & HYDROLOGY ASSESSMENT",
+  "relevant": "${module_water} = 'yes'",
+  "items": [
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "water_source_type",
+      "label": "Primary Water Source Type",
+      "hint": "Select the dominant water source within or adjacent to the plot",
+      "required": true,
+      "select_type": "select_one",
+      "list_name": "water_source_type"
+    },
+    {
+      "kind": "question",
+      "type": "text",
+      "name": "water_source_name",
+      "label": "Water Source Name",
+      "hint": "e.g., Sundays River, Klipfontein Spring",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "geopoint",
+      "name": "water_source_gps",
+      "label": "Water Source GPS",
+      "hint": "GPS point at the water source nearest to plot",
+      "required": true
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "flow_regime",
+      "label": "Flow Regime",
+      "hint": "Classification of water flow pattern",
+      "required": true,
+      "select_type": "select_one",
+      "list_name": "flow_regime"
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "seasonal_availability",
+      "label": "Seasonal Water Availability",
+      "hint": "How reliable is this water source throughout the year?",
+      "required": true,
+      "select_type": "select_one",
+      "list_name": "seasonal_availability"
+    },
+    {
+      "kind": "question",
+      "type": "decimal",
+      "name": "water_ph",
+      "label": "Water pH",
+      "hint": "pH value at water source (use portable pH meter if available)",
+      "required": false,
+      "constraint": ". >= 4 and . <= 10"
+    },
+    {
+      "kind": "question",
+      "type": "decimal",
+      "name": "water_temperature",
+      "label": "Water Temperature (°C)",
+      "hint": "In-situ temperature measurement",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "decimal",
+      "name": "water_turbidity_ntu",
+      "label": "Turbidity (NTU)",
+      "hint": "Nephelometric Turbidity Units",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "decimal",
+      "name": "electrical_conductivity",
+      "label": "Electrical Conductivity (μS/cm)",
+      "hint": "Measure of dissolved salts/minerals",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "water_quality_category",
+      "label": "Water Quality Category",
+      "hint": "Overall assessment based on field tests",
+      "required": false,
+      "select_type": "select_one",
+      "list_name": "water_quality_category"
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "riparian_veg_condition",
+      "label": "Riparian Vegetation Condition",
+      "hint": "Health of vegetation along water source banks",
+      "required": true,
+      "select_type": "select_one",
+      "list_name": "riparian_condition"
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "stream_bank_erosion",
+      "label": "Stream Bank Erosion Level",
+      "hint": "Assess erosion on both banks",
+      "required": true,
+      "select_type": "select_one",
+      "list_name": "stream_bank_erosion"
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "wetland_type",
+      "label": "Wetland Type (if applicable)",
+      "hint": "Hydrogeomorphic wetland classification",
+      "required": false,
+      "select_type": "select_one",
+      "list_name": "wetland_type"
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "wetland_condition",
+      "label": "Wetland Condition",
+      "hint": "Overall wetland health assessment",
+      "required": false,
+      "select_type": "select_one",
+      "list_name": "wetland_condition"
+    },
+    {
+      "kind": "question",
+      "type": "integer",
+      "name": "wetland_width_m",
+      "label": "Wetland Buffer Width (m)",
+      "hint": "Width of intact wetland vegetation buffer",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "select_multiple",
+      "name": "water_extraction_uses",
+      "label": "Water Extraction Uses",
+      "hint": "Select all uses of water from this source",
+      "required": false,
+      "select_type": "select_multiple",
+      "list_name": "water_extraction_uses"
+    },
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "downstream_impacts",
+      "label": "Downstream Hydrological Impacts",
+      "hint": "Visible impacts affecting downstream water availability",
+      "required": false,
+      "select_type": "select_one",
+      "list_name": "downstream_impacts"
+    },
+    {
+      "kind": "question",
+      "type": "text",
+      "name": "water_notes",
+      "label": "Additional Hydrology Notes",
+      "hint": "Any other observations relevant to water management and restoration",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "image",
+      "name": "water_source_photo",
+      "label": "Water Source Photo",
+      "hint": "Photograph of the water source showing context",
+      "required": false,
+      "parameters": "max-pixels=1024"
+    },
+    {
+      "kind": "question",
+      "type": "image",
+      "name": "riparian_photo",
+      "label": "Riparian Vegetation Photo",
+      "hint": "Photo showing riparian zone condition",
+      "required": false,
+      "parameters": "max-pixels=1024"
+    }
+  ]
+}

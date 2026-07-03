@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 120 20% 4%;
+    --foreground: 120 15% 92%;
+    --card: 120 18% 8%;
+    --card-foreground: 120 15% 92%;
+    --popover: 120 18% 8%;
+    --popover-foreground: 120 15% 92%;
+    --primary: 100 20% 52%;
+    --primary-foreground: 120 20% 4%;
+    --secondary: 120 25% 14%;
+    --secondary-foreground: 120 15% 92%;
+    --muted: 120 25% 14%;
+    --muted-foreground: 100 10% 52%;
+    --accent: 100 20% 52%;
+    --accent-foreground: 120 20% 4%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 120 20% 15%;
+    --input: 120 20% 15%;
+    --ring: 100 20% 52%;
+    --radius: 0.875rem;
+    --sidebar-background: 120 18% 8%;
+    --sidebar-foreground: 120 15% 92%;
+    --sidebar-primary: 100 20% 52%;
+    --sidebar-primary-foreground: 120 20% 4%;
+    --sidebar-accent: 120 25% 14%;
+    --sidebar-accent-foreground: 120 15% 92%;
+    --sidebar-border: 120 20% 15%;
+    --sidebar-ring: 100 20% 52%;
+
+    /* Custom design tokens */
+    --bg-void: #0a0e0a;
+    --bg-earth: #121a12;
+    --bg-moss: #1a2e1a;
+    --bg-canopy: #0f1f0f;
+    --text-primary: #e8f0e6;
+    --text-secondary: #8a9a84;
+    --text-muted: #5a6a54;
+    --accent-olive: #7a9e6e;
+    --accent-gold: #c4a84a;
+    --accent-terracotta: #b87a5a;
+    --accent-sage: #9ab89a;
+    --border-subtle: #1f2f1f;
+    --border-medium: #2a3f2a;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    background-color: var(--bg-void);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  code, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Leaflet map custom dark theme */
+.leaflet-container {
+  background: var(--bg-canopy) !important;
+}
+
+/* Custom scrollbar */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-void);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-medium);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+  }
+}
+
+/* Animations */
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.4; }
+  50% { transform: scale(1.5); opacity: 0.1; }
+  100% { transform: scale(1); opacity: 0.4; }
+}
+
+@keyframes marker-appear {
+  0% { transform: scale(0); }
+  70% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s ease-in-out infinite;
+}
+
+.animate-marker-appear {
+  animation: marker-appear 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.25s ease-out forwards;
+}
+
+/* Stagger delays */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.10s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.20s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.30s; }
+.stagger-7 { animation-delay: 0.35s; }
+.stagger-8 { animation-delay: 0.40s; }
+.stagger-9 { animation-delay: 0.45s; }
+.stagger-10 { animation-delay: 0.50s; }
+.stagger-11 { animation-delay: 0.55s; }
+.stagger-12 { animation-delay: 0.60s; }

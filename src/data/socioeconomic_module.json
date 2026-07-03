@@ -1,0 +1,305 @@
+{
+  "module_name": "grp_socioeconomic",
+  "module_label": "SOCIO-ECONOMIC & COMMUNITY ASSESSMENT",
+  "relevant": "${module_socioeconomic} = 'yes'",
+  "items": [
+    {
+      "kind": "question",
+      "type": "select_one",
+      "name": "community_type",
+      "label": "Community Type",
+      "hint": "Classification of settlement pattern",
+      "required": true,
+      "select_type": "select_one",
+      "list_name": "community_type"
+    },
+    {
+      "kind": "question",
+      "type": "integer",
+      "name": "households_nearby",
+      "label": "Estimated Households Within 5km",
+      "hint": "Approximate number of households living near the plot",
+      "required": true
+    },
+    {
+      "kind": "question",
+      "type": "integer",
+      "name": "population_estimate",
+      "label": "Estimated Population Within 5km",
+      "hint": "Total people in surrounding communities",
+      "required": false
+    },
+    {
+      "kind": "group",
+      "name": "grp_land_tenure_detail",
+      "label": "Land Tenure & Access",
+      "appearance": "field-list",
+      "items": [
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "tenure_security",
+          "label": "Land Tenure Security",
+          "hint": "How secure is the land tenure for restoration?",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "tenure_security"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "land_use_current",
+          "label": "Current Primary Land Use",
+          "hint": "Dominant land use within the plot area",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "land_use_current"
+        },
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "land_use_history",
+          "label": "Historical Land Uses",
+          "hint": "Select all historical uses that have occurred here",
+          "required": false,
+          "select_type": "select_multiple",
+          "list_name": "land_use_history"
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "grp_livelihoods",
+      "label": "Livelihood Activities",
+      "appearance": "field-list",
+      "items": [
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "livelihood_activities",
+          "label": "Community Livelihood Activities",
+          "hint": "Select all that apply to households near the plot",
+          "required": true,
+          "select_type": "select_multiple",
+          "list_name": "livelihood_activities"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "primary_income_source",
+          "label": "Primary Income Source",
+          "hint": "Main source of household income in the area",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "primary_income_source"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "household_income_level",
+          "label": "Household Income Level (Monthly)",
+          "hint": "Approximate monthly household income bracket",
+          "required": false,
+          "select_type": "select_one",
+          "list_name": "income_level"
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "grp_restoration_perception",
+      "label": "Restoration Perception & Willingness",
+      "appearance": "field-list",
+      "items": [
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "community_restoration_awareness",
+          "label": "Community Awareness of Restoration",
+          "hint": "How aware is the community of restoration initiatives?",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "awareness_level"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "restoration_support",
+          "label": "Community Support for Restoration",
+          "hint": "Level of community support for landscape restoration",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "support_level"
+        },
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "expected_restoration_benefits",
+          "label": "Expected Benefits from Restoration",
+          "hint": "What benefits does the community expect?",
+          "required": false,
+          "select_type": "select_multiple",
+          "list_name": "restoration_benefits"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "willingness_to_participate",
+          "label": "Willingness to Participate in Restoration",
+          "hint": "Would community members participate in restoration work?",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "yes_no_unsure"
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "grp_indigenous_knowledge",
+      "label": "Indigenous & Traditional Knowledge",
+      "appearance": "field-list",
+      "items": [
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "traditional_leadership_involved",
+          "label": "Traditional Leadership Involved?",
+          "hint": "Are traditional leaders (chiefs/headmen) engaged in land management?",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "yes_no"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "indigenous_practices_present",
+          "label": "Indigenous Land Management Practices Present?",
+          "hint": "Are traditional/indigenous conservation practices still used?",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "yes_no"
+        },
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "indigenous_practices_types",
+          "label": "Types of Indigenous Practices",
+          "hint": "Select applicable traditional management practices",
+          "required": false,
+          "select_type": "select_multiple",
+          "list_name": "indigenous_practices"
+        },
+        {
+          "kind": "question",
+          "type": "text",
+          "name": "traditional_knowledge_notes",
+          "label": "Traditional Knowledge Notes",
+          "hint": "Document any local ecological knowledge relevant to restoration",
+          "required": false
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "grp_capacity_needs",
+      "label": "Capacity & Resource Needs",
+      "appearance": "field-list",
+      "items": [
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "capacity_building_needs",
+          "label": "Capacity Building Needs",
+          "hint": "What training/skills do community members need for restoration?",
+          "required": false,
+          "select_type": "select_multiple",
+          "list_name": "capacity_needs"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "job_creation_potential",
+          "label": "Potential Job Creation from Restoration",
+          "hint": "Estimated number of jobs restoration could create locally",
+          "required": false,
+          "select_type": "select_one",
+          "list_name": "job_potential"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "gender_balance_participation",
+          "label": "Gender Balance in Restoration Work",
+          "hint": "Observed/expected gender participation in restoration activities",
+          "required": false,
+          "select_type": "select_one",
+          "list_name": "gender_balance"
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "grp_restoration_challenges",
+      "label": "Restoration Challenges & Risks",
+      "appearance": "field-list",
+      "items": [
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "restoration_challenges",
+          "label": "Key Restoration Challenges",
+          "hint": "Select all challenges that could hinder restoration",
+          "required": false,
+          "select_type": "select_multiple",
+          "list_name": "restoration_challenges"
+        },
+        {
+          "kind": "question",
+          "type": "select_one",
+          "name": "fire_risk_level",
+          "label": "Fire Risk Level",
+          "hint": "Risk of wildfire in the area",
+          "required": true,
+          "select_type": "select_one",
+          "list_name": "fire_risk"
+        },
+        {
+          "kind": "question",
+          "type": "select_multiple",
+          "name": "invasive_species_threats",
+          "label": "Invasive Species Threats to Restoration",
+          "hint": "Which invasive species threaten restoration success?",
+          "required": false,
+          "select_type": "select_multiple",
+          "list_name": "invasive_threats"
+        }
+      ]
+    },
+    {
+      "kind": "question",
+      "type": "text",
+      "name": "socioeconomic_notes",
+      "label": "Additional Socio-Economic Notes",
+      "hint": "Any other observations relevant to community engagement and restoration",
+      "required": false
+    },
+    {
+      "kind": "question",
+      "type": "image",
+      "name": "community_photo",
+      "label": "Community Context Photo",
+      "hint": "Photo showing community and land use context",
+      "required": false,
+      "parameters": "max-pixels=1024"
+    },
+    {
+      "kind": "question",
+      "type": "image",
+      "name": "land_use_photo",
+      "label": "Land Use Photo",
+      "hint": "Photo showing current land use practices",
+      "required": false,
+      "parameters": "max-pixels=1024"
+    }
+  ]
+}

@@ -1,0 +1,1980 @@
+{
+  "aspect_other": [
+    {
+      "name": "north",
+      "label": "North (0\u00b0)"
+    },
+    {
+      "name": "northeast",
+      "label": "North-East (45\u00b0)"
+    },
+    {
+      "name": "east",
+      "label": "East (90\u00b0)"
+    },
+    {
+      "name": "southeast",
+      "label": "South-East (135\u00b0)"
+    },
+    {
+      "name": "south",
+      "label": "South (180\u00b0)"
+    },
+    {
+      "name": "southwest",
+      "label": "South-West (225\u00b0)"
+    },
+    {
+      "name": "west",
+      "label": "West (270\u00b0)"
+    },
+    {
+      "name": "northwest",
+      "label": "North-West (315\u00b0)"
+    },
+    {
+      "name": "flat",
+      "label": "Flat/No Aspect"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "biodiversity_type_other": [
+    {
+      "name": "tree",
+      "label": "Tree/Shrub"
+    },
+    {
+      "name": "herb",
+      "label": "Herb/Forb"
+    },
+    {
+      "name": "grass",
+      "label": "Grass"
+    },
+    {
+      "name": "fern",
+      "label": "Fern"
+    },
+    {
+      "name": "animal_sign",
+      "label": "Animal Sign"
+    },
+    {
+      "name": "invasive",
+      "label": "Invasive Species"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "burn_history": [
+    {
+      "name": "recent",
+      "label": "Recent (within 1 year)"
+    },
+    {
+      "name": "1_2_years",
+      "label": "1-2 years ago"
+    },
+    {
+      "name": "2_5_years",
+      "label": "2-5 years ago"
+    },
+    {
+      "name": "more_5_years",
+      "label": "More than 5 years ago"
+    },
+    {
+      "name": "never",
+      "label": "Never/No evidence of burning"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "degradation_level_other": [
+    {
+      "name": "none",
+      "label": "None/Pristine"
+    },
+    {
+      "name": "low",
+      "label": "Low - Minor disturbances"
+    },
+    {
+      "name": "moderate",
+      "label": "Moderate - Some loss of function"
+    },
+    {
+      "name": "high",
+      "label": "High - Significant degradation"
+    },
+    {
+      "name": "severe",
+      "label": "Severe - Major rehabilitation needed"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "depth_class_other": [
+    {
+      "name": "topsoil",
+      "label": "Topsoil (0-10cm)"
+    },
+    {
+      "name": "subsoil",
+      "label": "Subsoil (10-30cm)"
+    },
+    {
+      "name": "deep",
+      "label": "Deep (30-50cm)"
+    },
+    {
+      "name": "custom",
+      "label": "Custom Depth"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "erosion_other": [
+    {
+      "name": "none",
+      "label": "No visible erosion"
+    },
+    {
+      "name": "sheet",
+      "label": "Sheet erosion (surface wash)"
+    },
+    {
+      "name": "rill",
+      "label": "Rill erosion (small channels)"
+    },
+    {
+      "name": "gully",
+      "label": "Gully erosion (large channels)"
+    },
+    {
+      "name": "slump",
+      "label": "Slumping/mass movement"
+    },
+    {
+      "name": "wind",
+      "label": "Wind erosion"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "forest_type_other": [
+    {
+      "name": "afrotemperate",
+      "label": "Afrotemperate Forest"
+    },
+    {
+      "name": "thicket",
+      "label": "Albany Thicket"
+    },
+    {
+      "name": "savanna",
+      "label": "Savanna Woodland"
+    },
+    {
+      "name": "grassland",
+      "label": "Grassland"
+    },
+    {
+      "name": "plantation",
+      "label": "Commercial Plantation"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "grass_species_bio": [
+    {
+      "name": "loteropsis_semialata",
+      "label": "Loteropsis semialata"
+    },
+    {
+      "name": "andropogon_eucomis",
+      "label": "Andropogon eucomis"
+    },
+    {
+      "name": "bewsia_biflora",
+      "label": "Bewsia biflora"
+    },
+    {
+      "name": "brachiaria_serrata",
+      "label": "Brachiaria serrata"
+    },
+    {
+      "name": "cymbopogon_nardus",
+      "label": "Cymbopogon nardus"
+    },
+    {
+      "name": "cymbopogon_pospichilii",
+      "label": "Cymbopogon pospichilii"
+    },
+    {
+      "name": "cynodon_transvaalensis",
+      "label": "Cynodon transvaalensis"
+    },
+    {
+      "name": "digitaria_sanguinalis",
+      "label": "Digitaria sanguinalis"
+    },
+    {
+      "name": "ehrharta_calycina",
+      "label": "Ehrharta calycina"
+    },
+    {
+      "name": "elionurus_muticus",
+      "label": "Elionurus muticus"
+    },
+    {
+      "name": "eragrostis_curvula",
+      "label": "Eragrostis curvula"
+    },
+    {
+      "name": "festuca_scabra",
+      "label": "Festuca scabra"
+    },
+    {
+      "name": "heteropogon_contortus",
+      "label": "Heteropogon contortus"
+    },
+    {
+      "name": "hyparrhenia_hirta",
+      "label": "Hyparrhenia hirta"
+    },
+    {
+      "name": "imperata_cylindrica",
+      "label": "Imperata cylindrica"
+    },
+    {
+      "name": "aristida_junciformis",
+      "label": "Aristida junciformis"
+    },
+    {
+      "name": "megathyrsus_maximus",
+      "label": "Megathyrsus maximus"
+    },
+    {
+      "name": "pennisetum_clandestinum",
+      "label": "Pennisetum clandestinum"
+    },
+    {
+      "name": "sporobolus_africanus",
+      "label": "Sporobolus africanus"
+    },
+    {
+      "name": "themeda_triandra",
+      "label": "Themeda triandra"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "grass_species_list": [
+    {
+      "name": "loteropsis_semialata",
+      "label": "Loteropsis semialata"
+    },
+    {
+      "name": "andropogon_eucomis",
+      "label": "Andropogon eucomis"
+    },
+    {
+      "name": "bewsia_biflora",
+      "label": "Bewsia biflora"
+    },
+    {
+      "name": "brachiaria_serrata",
+      "label": "Brachiaria serrata"
+    },
+    {
+      "name": "cymbopogon_nardus",
+      "label": "Cymbopogon nardus"
+    },
+    {
+      "name": "cynodon_transvaalensis",
+      "label": "Cynodon transvaalensis"
+    },
+    {
+      "name": "ehrharta_calycina",
+      "label": "Ehrharta calycina"
+    },
+    {
+      "name": "elionurus_muticus",
+      "label": "Elionurus muticus"
+    },
+    {
+      "name": "festuca_scabra",
+      "label": "Festuca scabra"
+    },
+    {
+      "name": "heteropogon_contortus",
+      "label": "Heteropogon contortus"
+    },
+    {
+      "name": "hyparrhenia_hirta",
+      "label": "Hyparrhenia hirta"
+    },
+    {
+      "name": "imperata_cylindrica",
+      "label": "Imperata cylindrica"
+    },
+    {
+      "name": "megathyrsus_maximus",
+      "label": "Megathyrsus maximus"
+    },
+    {
+      "name": "themeda_triandra",
+      "label": "Themeda triandra"
+    },
+    {
+      "name": "mixed",
+      "label": "Mixed grass species"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    },
+    {
+      "name": "digitaria_sanguinalis",
+      "label": "Digitaria sanguinalis"
+    },
+    {
+      "name": "cymbopogon_pospichilii",
+      "label": "Cymbopogon pospichilii"
+    },
+    {
+      "name": "eragrostis_curvula",
+      "label": "Eragrostis curvula"
+    },
+    {
+      "name": "aristida_junciformis",
+      "label": "Aristida junciformis"
+    },
+    {
+      "name": "sporobolus_africanus",
+      "label": "Sporobolus africanus"
+    },
+    {
+      "name": "pennisetum_clandestinum",
+      "label": "Pennisetum clandestinum"
+    }
+  ],
+  "habitat_condition_other": [
+    {
+      "name": "pristine",
+      "label": "Pristine/Natural"
+    },
+    {
+      "name": "good",
+      "label": "Good Condition"
+    },
+    {
+      "name": "moderate",
+      "label": "Moderate Degradation"
+    },
+    {
+      "name": "degraded",
+      "label": "Degraded"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "land_tenure_other": [
+    {
+      "name": "communal",
+      "label": "Communal Land"
+    },
+    {
+      "name": "private",
+      "label": "Private Land"
+    },
+    {
+      "name": "state",
+      "label": "State Land"
+    },
+    {
+      "name": "community",
+      "label": "Community Trust"
+    },
+    {
+      "name": "pa",
+      "label": "Protected Area"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "landform_other": [
+    {
+      "name": "ridge",
+      "label": "Ridge/Crest"
+    },
+    {
+      "name": "upper_slope",
+      "label": "Upper Slope"
+    },
+    {
+      "name": "mid_slope",
+      "label": "Middle Slope"
+    },
+    {
+      "name": "lower_slope",
+      "label": "Lower Slope"
+    },
+    {
+      "name": "valley",
+      "label": "Valley/Footslope"
+    },
+    {
+      "name": "plain",
+      "label": "Plain/Flat"
+    },
+    {
+      "name": "depression",
+      "label": "Depression/Wetland"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "photo_type_other": [
+    {
+      "name": "whole_plant",
+      "label": "Whole Plant/Organism"
+    },
+    {
+      "name": "leaf_detail",
+      "label": "Leaf/Stem Detail"
+    },
+    {
+      "name": "flower_fruit",
+      "label": "Flower/Fruit/Seed"
+    },
+    {
+      "name": "bark_trunk",
+      "label": "Bark/Trunk Texture"
+    },
+    {
+      "name": "habitat",
+      "label": "Habitat Context"
+    },
+    {
+      "name": "close_up",
+      "label": "Diagnostic Close-up"
+    },
+    {
+      "name": "scale",
+      "label": "Scale/Reference Object"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "province": [
+    {
+      "name": "eastern_cape",
+      "label": "Eastern Cape"
+    },
+    {
+      "name": "free_state",
+      "label": "Free State"
+    },
+    {
+      "name": "gauteng",
+      "label": "Gauteng"
+    },
+    {
+      "name": "kwazulu_natal",
+      "label": "KwaZulu-Natal"
+    },
+    {
+      "name": "limpopo",
+      "label": "Limpopo"
+    },
+    {
+      "name": "mpumalanga",
+      "label": "Mpumalanga"
+    },
+    {
+      "name": "northern_cape",
+      "label": "Northern Cape"
+    },
+    {
+      "name": "north_west",
+      "label": "North West"
+    },
+    {
+      "name": "western_cape",
+      "label": "Western Cape"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "sdgs_other": [
+    {
+      "name": "sdg13",
+      "label": "SDG 13: Climate Action"
+    },
+    {
+      "name": "sdg15",
+      "label": "SDG 15: Life on Land"
+    },
+    {
+      "name": "sdg1",
+      "label": "SDG 1: No Poverty"
+    },
+    {
+      "name": "sdg8",
+      "label": "SDG 8: Decent Work"
+    },
+    {
+      "name": "sdg12",
+      "label": "SDG 12: Responsible Consumption"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "settlement_dist": [
+    {
+      "name": "less_500m",
+      "label": "0-500m (Very close)"
+    },
+    {
+      "name": "500_1500m",
+      "label": "500m-1500m (Moderate distance)"
+    },
+    {
+      "name": "beyond_1500m",
+      "label": "More than 1500m (Remote)"
+    }
+  ],
+  "soil_point_id_other": [
+    {
+      "name": "p1",
+      "label": "Point 1 (Center)"
+    },
+    {
+      "name": "p2",
+      "label": "Point 2 (North)"
+    },
+    {
+      "name": "p3",
+      "label": "Point 3 (East)"
+    },
+    {
+      "name": "p4",
+      "label": "Point 4 (South)"
+    },
+    {
+      "name": "p5",
+      "label": "Point 5 (West)"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "soil_type_other": [
+    {
+      "name": "sand",
+      "label": "Sand"
+    },
+    {
+      "name": "loam",
+      "label": "Loam"
+    },
+    {
+      "name": "clay",
+      "label": "Clay"
+    },
+    {
+      "name": "sandy_loam",
+      "label": "Sandy Loam"
+    },
+    {
+      "name": "clay_loam",
+      "label": "Clay Loam"
+    },
+    {
+      "name": "silt",
+      "label": "Silt"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "species_list_bio_other": [
+    {
+      "name": "acacia_karroo",
+      "label": "Acacia karroo (Soetdoring)"
+    },
+    {
+      "name": "acacia_mearnsii",
+      "label": "Acacia mearnsii (Black Wattle)"
+    },
+    {
+      "name": "afrocarpus_falcatus",
+      "label": "Afrocarpus falcatus (Outeniqua Yellowwood)"
+    },
+    {
+      "name": "brabejum",
+      "label": "Brabejum stellatifolium (Wild Almond)"
+    },
+    {
+      "name": "celtis_africana",
+      "label": "Celtis africana (White Stinkwood)"
+    },
+    {
+      "name": "euphorbia",
+      "label": "Euphorbia spp."
+    },
+    {
+      "name": "ficus",
+      "label": "Ficus spp. (Wild Fig)"
+    },
+    {
+      "name": "ilex_mitis",
+      "label": "Ilex mitis (African Holly)"
+    },
+    {
+      "name": "olea_capensis",
+      "label": "Olea capensis (Ironwood)"
+    },
+    {
+      "name": "podocarpus",
+      "label": "Podocarpus latifolius (Real Yellowwood)"
+    },
+    {
+      "name": "prunus_africana",
+      "label": "Prunus africana (Red Stinkwood)"
+    },
+    {
+      "name": "virgilia",
+      "label": "Virgilia oroboides (Blossom Tree)"
+    },
+    {
+      "name": "invasive_wattle",
+      "label": "Invasive Acacia spp."
+    },
+    {
+      "name": "eucalyptus",
+      "label": "Eucalyptus spp."
+    },
+    {
+      "name": "pine",
+      "label": "Pinus spp."
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    },
+    {
+      "name": "loteropsis_semialata",
+      "label": "Loteropsis semialata"
+    },
+    {
+      "name": "andropogon_eucomis",
+      "label": "Andropogon eucomis"
+    },
+    {
+      "name": "bewsia_biflora",
+      "label": "Bewsia biflora"
+    },
+    {
+      "name": "brachiaria_serrata",
+      "label": "Brachiaria serrata"
+    },
+    {
+      "name": "cymbopogon_nardus",
+      "label": "Cymbopogon nardus"
+    },
+    {
+      "name": "cynodon_transvaalensis",
+      "label": "Cynodon transvaalensis"
+    },
+    {
+      "name": "ehrharta_calycina",
+      "label": "Ehrharta calycina"
+    },
+    {
+      "name": "elionurus_muticus",
+      "label": "Elionurus muticus"
+    },
+    {
+      "name": "festuca_scabra",
+      "label": "Festuca scabra"
+    },
+    {
+      "name": "heteropogon_contortus",
+      "label": "Heteropogon contortus"
+    },
+    {
+      "name": "hyparrhenia_hirta",
+      "label": "Hyparrhenia hirta"
+    },
+    {
+      "name": "imperata_cylindrica",
+      "label": "Imperata cylindrica"
+    },
+    {
+      "name": "megathyrsus_maximus",
+      "label": "Megathyrsus maximus"
+    },
+    {
+      "name": "themeda_triandra",
+      "label": "Themeda triandra"
+    },
+    {
+      "name": "digitaria_sanguinalis",
+      "label": "Digitaria sanguinalis"
+    },
+    {
+      "name": "cymbopogon_pospichilii",
+      "label": "Cymbopogon pospichilii"
+    },
+    {
+      "name": "eragrostis_curvula",
+      "label": "Eragrostis curvula"
+    },
+    {
+      "name": "aristida_junciformis",
+      "label": "Aristida junciformis"
+    },
+    {
+      "name": "sporobolus_africanus",
+      "label": "Sporobolus africanus"
+    },
+    {
+      "name": "pennisetum_clandestinum",
+      "label": "Pennisetum clandestinum"
+    }
+  ],
+  "species_list_other": [
+    {
+      "name": "acacia_karroo",
+      "label": "Acacia karroo (Soetdoring)"
+    },
+    {
+      "name": "acacia_mearnsii",
+      "label": "Acacia mearnsii (Black Wattle)"
+    },
+    {
+      "name": "afrocarpus_falcatus",
+      "label": "Afrocarpus falcatus (Outeniqua Yellowwood)"
+    },
+    {
+      "name": "brabejum",
+      "label": "Brabejum stellatifolium (Wild Almond)"
+    },
+    {
+      "name": "celtis_africana",
+      "label": "Celtis africana (White Stinkwood)"
+    },
+    {
+      "name": "euphorbia",
+      "label": "Euphorbia spp."
+    },
+    {
+      "name": "ficus",
+      "label": "Ficus spp. (Wild Fig)"
+    },
+    {
+      "name": "ilex_mitis",
+      "label": "Ilex mitis (African Holly)"
+    },
+    {
+      "name": "olea_capensis",
+      "label": "Olea capensis (Ironwood)"
+    },
+    {
+      "name": "podocarpus",
+      "label": "Podocarpus latifolius (Real Yellowwood)"
+    },
+    {
+      "name": "prunus_africana",
+      "label": "Prunus africana (Red Stinkwood)"
+    },
+    {
+      "name": "virgilia",
+      "label": "Virgilia oroboides (Blossom Tree)"
+    },
+    {
+      "name": "invasive_wattle",
+      "label": "Invasive Acacia spp."
+    },
+    {
+      "name": "eucalyptus",
+      "label": "Eucalyptus spp."
+    },
+    {
+      "name": "pine",
+      "label": "Pinus spp."
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    },
+    {
+      "name": "loteropsis_semialata",
+      "label": "Loteropsis semialata"
+    },
+    {
+      "name": "andropogon_eucomis",
+      "label": "Andropogon eucomis"
+    },
+    {
+      "name": "bewsia_biflora",
+      "label": "Bewsia biflora"
+    },
+    {
+      "name": "brachiaria_serrata",
+      "label": "Brachiaria serrata"
+    },
+    {
+      "name": "cymbopogon_nardus",
+      "label": "Cymbopogon nardus"
+    },
+    {
+      "name": "cynodon_transvaalensis",
+      "label": "Cynodon transvaalensis"
+    },
+    {
+      "name": "ehrharta_calycina",
+      "label": "Ehrharta calycina"
+    },
+    {
+      "name": "elionurus_muticus",
+      "label": "Elionurus muticus"
+    },
+    {
+      "name": "festuca_scabra",
+      "label": "Festuca scabra"
+    },
+    {
+      "name": "heteropogon_contortus",
+      "label": "Heteropogon contortus"
+    },
+    {
+      "name": "hyparrhenia_hirta",
+      "label": "Hyparrhenia hirta"
+    },
+    {
+      "name": "imperata_cylindrica",
+      "label": "Imperata cylindrica"
+    },
+    {
+      "name": "megathyrsus_maximus",
+      "label": "Megathyrsus maximus"
+    },
+    {
+      "name": "themeda_triandra",
+      "label": "Themeda triandra"
+    }
+  ],
+  "standards_other": [
+    {
+      "name": "ccb",
+      "label": "CCB (Climate, Community & Biodiversity)"
+    },
+    {
+      "name": "vcs",
+      "label": "VCS (Verified Carbon Standard)"
+    },
+    {
+      "name": "ccb_vcs",
+      "label": "CCB + VCS"
+    },
+    {
+      "name": "gold",
+      "label": "Gold Standard"
+    },
+    {
+      "name": "planvivo",
+      "label": "Plan Vivo"
+    },
+    {
+      "name": "multiple",
+      "label": "Multiple Standards"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "threat_level_other": [
+    {
+      "name": "lc",
+      "label": "Least Concern (LC)"
+    },
+    {
+      "name": "nt",
+      "label": "Near Threatened (NT)"
+    },
+    {
+      "name": "vu",
+      "label": "Vulnerable (VU)"
+    },
+    {
+      "name": "en",
+      "label": "Endangered (EN)"
+    },
+    {
+      "name": "cr",
+      "label": "Critically Endangered (CR)"
+    },
+    {
+      "name": "invasive",
+      "label": "Invasive/Alien"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "transect_id_other": [
+    {
+      "name": "t1",
+      "label": "Transect 1 (NE-SW)"
+    },
+    {
+      "name": "t2",
+      "label": "Transect 2 (NW-SE)"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "tree_species_bio": [
+    {
+      "name": "acacia_karroo",
+      "label": "Acacia karroo (Soetdoring)"
+    },
+    {
+      "name": "acacia_mearnsii",
+      "label": "Acacia mearnsii (Black Wattle)"
+    },
+    {
+      "name": "afrocarpus_falcatus",
+      "label": "Afrocarpus falcatus (Outeniqua Yellowwood)"
+    },
+    {
+      "name": "brabejum",
+      "label": "Brabejum stellatifolium (Wild Almond)"
+    },
+    {
+      "name": "celtis_africana",
+      "label": "Celtis africana (White Stinkwood)"
+    },
+    {
+      "name": "euphorbia",
+      "label": "Euphorbia spp."
+    },
+    {
+      "name": "ficus",
+      "label": "Ficus spp. (Wild Fig)"
+    },
+    {
+      "name": "ilex_mitis",
+      "label": "Ilex mitis (African Holly)"
+    },
+    {
+      "name": "olea_capensis",
+      "label": "Olea capensis (Ironwood)"
+    },
+    {
+      "name": "podocarpus",
+      "label": "Podocarpus latifolius (Real Yellowwood)"
+    },
+    {
+      "name": "prunus_africana",
+      "label": "Prunus africana (Red Stinkwood)"
+    },
+    {
+      "name": "virgilia",
+      "label": "Virgilia oroboides (Blossom Tree)"
+    },
+    {
+      "name": "invasive_wattle",
+      "label": "Invasive Acacia spp."
+    },
+    {
+      "name": "eucalyptus",
+      "label": "Eucalyptus spp."
+    },
+    {
+      "name": "pine",
+      "label": "Pinus spp."
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "tree_status_other": [
+    {
+      "name": "live",
+      "label": "Live/Healthy"
+    },
+    {
+      "name": "live_damaged",
+      "label": "Live/Damaged"
+    },
+    {
+      "name": "dead_standing",
+      "label": "Dead Standing"
+    },
+    {
+      "name": "dead_down",
+      "label": "Dead Down"
+    },
+    {
+      "name": "stump",
+      "label": "Stump"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "water_distance_other": [
+    {
+      "name": "less_100m",
+      "label": "Less than 100m"
+    },
+    {
+      "name": "100_200m",
+      "label": "100-200m"
+    },
+    {
+      "name": "200_500m",
+      "label": "200-500m"
+    },
+    {
+      "name": "greater_500m",
+      "label": "Greater than 500m"
+    },
+    {
+      "name": "no_water",
+      "label": "No permanent water nearby"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "water_point_dist": [
+    {
+      "name": "less_200m",
+      "label": "0-200m (Very close)"
+    },
+    {
+      "name": "200_600m",
+      "label": "200-600m (Moderate distance)"
+    },
+    {
+      "name": "beyond_600m",
+      "label": "Beyond 600m (Distant)"
+    }
+  ],
+  "yes_no": [
+    {
+      "name": "yes",
+      "label": "Yes"
+    },
+    {
+      "name": "no",
+      "label": "No"
+    }
+  ],
+  "yes_no_other": [
+    {
+      "name": "yes",
+      "label": "Yes"
+    },
+    {
+      "name": "no",
+      "label": "No"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "water_source_type": [
+    {
+      "name": "perennial_river",
+      "label": "Perennial River"
+    },
+    {
+      "name": "seasonal_river",
+      "label": "Seasonal River/Stream"
+    },
+    {
+      "name": "spring",
+      "label": "Spring (Natural)"
+    },
+    {
+      "name": "wetland",
+      "label": "Wetland/Marsh"
+    },
+    {
+      "name": "dam_reservoir",
+      "label": "Dam/Reservoir"
+    },
+    {
+      "name": "farm_dam",
+      "label": "Farm Dam"
+    },
+    {
+      "name": "groundwater_borehole",
+      "label": "Groundwater/Borehole"
+    },
+    {
+      "name": "rainwater_harvest",
+      "label": "Rainwater Harvesting"
+    },
+    {
+      "name": "ephemeral_pan",
+      "label": "Ephemeral Pan/Vlei"
+    },
+    {
+      "name": "no_water",
+      "label": "No Permanent Water Source"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "flow_regime": [
+    {
+      "name": "perennial",
+      "label": "Perennial (flows year-round)"
+    },
+    {
+      "name": "intermittent",
+      "label": "Intermittent (seasonal flow)"
+    },
+    {
+      "name": "ephemeral",
+      "label": "Ephemeral (flows only after rain)"
+    },
+    {
+      "name": "dry",
+      "label": "Dry/No Flow Observed"
+    },
+    {
+      "name": "regulated",
+      "label": "Regulated/Controlled (dam upstream)"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "seasonal_availability": [
+    {
+      "name": "permanent",
+      "label": "Permanent (available year-round)"
+    },
+    {
+      "name": "seasonal_reliable",
+      "label": "Seasonal but Reliable"
+    },
+    {
+      "name": "seasonal_unreliable",
+      "label": "Seasonal and Unreliable"
+    },
+    {
+      "name": "drought_prone",
+      "label": "Drought-Prone (often dries up)"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "water_quality_category": [
+    {
+      "name": "excellent",
+      "label": "Excellent (pristine, potable)"
+    },
+    {
+      "name": "good",
+      "label": "Good (minor impairments)"
+    },
+    {
+      "name": "fair",
+      "label": "Fair (some pollution/impairment)"
+    },
+    {
+      "name": "poor",
+      "label": "Poor (significantly impaired)"
+    },
+    {
+      "name": "very_poor",
+      "label": "Very Poor (heavily polluted)"
+    },
+    {
+      "name": "not_tested",
+      "label": "Not Field-Tested"
+    }
+  ],
+  "riparian_condition": [
+    {
+      "name": "pristine",
+      "label": "Pristine (intact natural vegetation)"
+    },
+    {
+      "name": "good",
+      "label": "Good (minor disturbances)"
+    },
+    {
+      "name": "moderate",
+      "label": "Moderate (some degradation)"
+    },
+    {
+      "name": "degraded",
+      "label": "Degraded (significant loss of vegetation)"
+    },
+    {
+      "name": "severely_degraded",
+      "label": "Severely Degraded (bare/cultivated banks)"
+    }
+  ],
+  "stream_bank_erosion": [
+    {
+      "name": "none",
+      "label": "None (stable banks)"
+    },
+    {
+      "name": "slight",
+      "label": "Slight (<10% bank affected)"
+    },
+    {
+      "name": "moderate",
+      "label": "Moderate (10-30% bank affected)"
+    },
+    {
+      "name": "severe",
+      "label": "Severe (30-60% bank affected)"
+    },
+    {
+      "name": "very_severe",
+      "label": "Very Severe (>60% bank affected)"
+    }
+  ],
+  "wetland_type": [
+    {
+      "name": "floodplain",
+      "label": "Floodplain"
+    },
+    {
+      "name": "depression",
+      "label": "Depression (endoreic basin)"
+    },
+    {
+      "name": "channelled_valley",
+      "label": "Channelled Valley Bottom"
+    },
+    {
+      "name": "hillslope_seep",
+      "label": "Hillslope Seep"
+    },
+    {
+      "name": "pan",
+      "label": "Pan (endorheic depression)"
+    },
+    {
+      "name": "estuarine",
+      "label": "Estuarine"
+    },
+    {
+      "name": "none",
+      "label": "No Wetland Present"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "wetland_condition": [
+    {
+      "name": "unmodified",
+      "label": "Unmodified (natural/near-natural)"
+    },
+    {
+      "name": "largely_natural",
+      "label": "Largely Natural"
+    },
+    {
+      "name": "moderately_modified",
+      "label": "Moderately Modified"
+    },
+    {
+      "name": "largely_modified",
+      "label": "Largely Modified"
+    },
+    {
+      "name": "seriously_modified",
+      "label": "Seriously Modified"
+    },
+    {
+      "name": "none",
+      "label": "No Wetland Present"
+    }
+  ],
+  "water_extraction_uses": [
+    {
+      "name": "domestic",
+      "label": "Domestic/Household"
+    },
+    {
+      "name": "livestock",
+      "label": "Livestock Watering"
+    },
+    {
+      "name": "irrigation",
+      "label": "Irrigation (Agriculture)"
+    },
+    {
+      "name": "mining",
+      "label": "Mining/Industrial"
+    },
+    {
+      "name": "recreation",
+      "label": "Recreation/Tourism"
+    },
+    {
+      "name": "ecosystem",
+      "label": "Ecosystem Maintenance"
+    },
+    {
+      "name": "none_observed",
+      "label": "No Extraction Observed"
+    }
+  ],
+  "downstream_impacts": [
+    {
+      "name": "none",
+      "label": "None Observed"
+    },
+    {
+      "name": "reduced_flow",
+      "label": "Reduced Downstream Flow"
+    },
+    {
+      "name": "sedimentation",
+      "label": "Increased Sedimentation"
+    },
+    {
+      "name": "pollution",
+      "label": "Pollution Transfer"
+    },
+    {
+      "name": "erosion",
+      "label": "Downstream Erosion"
+    },
+    {
+      "name": "wetland_loss",
+      "label": "Wetland Loss Downstream"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "community_type": [
+    {
+      "name": "rural_village",
+      "label": "Rural Village (traditional)"
+    },
+    {
+      "name": "rural_scattered",
+      "label": "Rural (scattered homesteads)"
+    },
+    {
+      "name": "peri_urban",
+      "label": "Peri-Urban"
+    },
+    {
+      "name": "township",
+      "label": "Township"
+    },
+    {
+      "name": "farm_laborer",
+      "label": "Farm Labourer Settlement"
+    },
+    {
+      "name": "communal_area",
+      "label": "Communal/Traditional Authority Area"
+    },
+    {
+      "name": "informal_settlement",
+      "label": "Informal Settlement"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "tenure_security": [
+    {
+      "name": "very_secure",
+      "label": "Very Secure (freehold/deed)"
+    },
+    {
+      "name": "secure",
+      "label": "Secure (CPAs, Trusts, Communal Permission)"
+    },
+    {
+      "name": "moderate",
+      "label": "Moderate (Permission to Occupy)"
+    },
+    {
+      "name": "insecure",
+      "label": "Insecure (no formal documentation)"
+    },
+    {
+      "name": "disputed",
+      "label": "Disputed (under land claim/court case)"
+    }
+  ],
+  "land_use_current": [
+    {
+      "name": "grazing",
+      "label": "Grazing (livestock)"
+    },
+    {
+      "name": "cropland",
+      "label": "Cropland (cultivation)"
+    },
+    {
+      "name": "fallow",
+      "label": "Fallow/Abandoned"
+    },
+    {
+      "name": "forest_reserve",
+      "label": "Forest Reserve/Protected"
+    },
+    {
+      "name": "plantation",
+      "label": "Commercial Plantation"
+    },
+    {
+      "name": "mining",
+      "label": "Mining/Extractive"
+    },
+    {
+      "name": "conservation",
+      "label": "Conservation Area"
+    },
+    {
+      "name": "unoccupied",
+      "label": "Unoccupied/Unused"
+    },
+    {
+      "name": "mixed_use",
+      "label": "Mixed Use"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "land_use_history": [
+    {
+      "name": "grazing",
+      "label": "Historical Grazing"
+    },
+    {
+      "name": "cropland",
+      "label": "Historical Cropland"
+    },
+    {
+      "name": "plantation",
+      "label": "Historical Plantation"
+    },
+    {
+      "name": "mining",
+      "label": "Historical Mining"
+    },
+    {
+      "name": "indigenous_forest",
+      "label": "Indigenous Forest (historically)"
+    },
+    {
+      "name": "settlement",
+      "label": "Settlement"
+    },
+    {
+      "name": "fire",
+      "label": "Repeated Fire History"
+    }
+  ],
+  "livelihood_activities": [
+    {
+      "name": "livestock",
+      "label": "Livestock Farming"
+    },
+    {
+      "name": "crop_farming",
+      "label": "Crop Farming (subsistence/commercial)"
+    },
+    {
+      "name": "wage_labour",
+      "label": "Wage Labour (farm/mine/other)"
+    },
+    {
+      "name": "informal_trade",
+      "label": "Informal Trade/Small Business"
+    },
+    {
+      "name": "remittances",
+      "label": "Remittances"
+    },
+    {
+      "name": "government_grant",
+      "label": "Government Social Grants"
+    },
+    {
+      "name": "tourism",
+      "label": "Tourism/Conservation Employment"
+    },
+    {
+      "name": "hunting_gathering",
+      "label": "Hunting/Gathering (wild resources)"
+    },
+    {
+      "name": "artisanal_mining",
+      "label": "Artisanal/Small-scale Mining"
+    },
+    {
+      "name": "other",
+      "label": "Other"
+    }
+  ],
+  "primary_income_source": [
+    {
+      "name": "agriculture",
+      "label": "Agriculture (crops/livestock)"
+    },
+    {
+      "name": "wage_labour",
+      "label": "Wage Labour"
+    },
+    {
+      "name": "social_grants",
+      "label": "Social Grants (SASSA)"
+    },
+    {
+      "name": "remittances",
+      "label": "Remittances"
+    },
+    {
+      "name": "informal_business",
+      "label": "Informal Business"
+    },
+    {
+      "name": "mining",
+      "label": "Mining (formal/informal)"
+    },
+    {
+      "name": "tourism",
+      "label": "Tourism/Conservation"
+    },
+    {
+      "name": "other",
+      "label": "Other"
+    }
+  ],
+  "income_level": [
+    {
+      "name": "below_poverty",
+      "label": "Below Food Poverty Line (<R760/month)"
+    },
+    {
+      "name": "low",
+      "label": "Low Income (R760 - R2,500/month)"
+    },
+    {
+      "name": "lower_middle",
+      "label": "Lower-Middle (R2,500 - R5,500/month)"
+    },
+    {
+      "name": "middle",
+      "label": "Middle Income (R5,500 - R15,000/month)"
+    },
+    {
+      "name": "above_middle",
+      "label": "Above Middle (>R15,000/month)"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown/Declined to Answer"
+    }
+  ],
+  "awareness_level": [
+    {
+      "name": "very_aware",
+      "label": "Very Aware (active engagement)"
+    },
+    {
+      "name": "aware",
+      "label": "Aware (have heard of it)"
+    },
+    {
+      "name": "somewhat",
+      "label": "Somewhat Aware (limited knowledge)"
+    },
+    {
+      "name": "not_aware",
+      "label": "Not Aware"
+    }
+  ],
+  "support_level": [
+    {
+      "name": "very_supportive",
+      "label": "Very Supportive"
+    },
+    {
+      "name": "supportive",
+      "label": "Supportive"
+    },
+    {
+      "name": "neutral",
+      "label": "Neutral"
+    },
+    {
+      "name": "opposed",
+      "label": "Opposed"
+    },
+    {
+      "name": "very_opposed",
+      "label": "Very Opposed"
+    }
+  ],
+  "restoration_benefits": [
+    {
+      "name": "jobs",
+      "label": "Job Creation"
+    },
+    {
+      "name": "water_security",
+      "label": "Improved Water Security"
+    },
+    {
+      "name": "grazing",
+      "label": "Better Grazing/Forage"
+    },
+    {
+      "name": "firewood",
+      "label": "Firewood/Fuelwood Supply"
+    },
+    {
+      "name": "medicinal_plants",
+      "label": "Medicinal Plants Access"
+    },
+    {
+      "name": "carbon_payments",
+      "label": "Carbon Credit Payments"
+    },
+    {
+      "name": "tourism",
+      "label": "Tourism Opportunities"
+    },
+    {
+      "name": "soil_protection",
+      "label": "Soil Erosion Protection"
+    },
+    {
+      "name": "biodiversity",
+      "label": "Biodiversity/Natural Heritage"
+    },
+    {
+      "name": "climate_adaptation",
+      "label": "Climate Change Adaptation"
+    }
+  ],
+  "yes_no_unsure": [
+    {
+      "name": "yes",
+      "label": "Yes"
+    },
+    {
+      "name": "no",
+      "label": "No"
+    },
+    {
+      "name": "unsure",
+      "label": "Unsure/Maybe"
+    }
+  ],
+  "indigenous_practices": [
+    {
+      "name": "controlled_burning",
+      "label": "Controlled Burning (traditional)"
+    },
+    {
+      "name": "rotational_grazing",
+      "label": "Rotational Grazing Systems"
+    },
+    {
+      "name": "seed_harvesting",
+      "label": "Indigenous Seed Harvesting"
+    },
+    {
+      "name": "water_harvesting",
+      "label": "Traditional Water Harvesting"
+    },
+    {
+      "name": "sacred_groves",
+      "label": "Sacred Grove Protection"
+    },
+    {
+      "name": "taboo_systems",
+      "label": "Taboo/Access Restriction Systems"
+    },
+    {
+      "name": "herbal_medicine",
+      "label": "Traditional Herbal Medicine Collection"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ],
+  "capacity_needs": [
+    {
+      "name": "nursery_management",
+      "label": "Tree Nursery Management"
+    },
+    {
+      "name": "planting_techniques",
+      "label": "Planting & Establishment Techniques"
+    },
+    {
+      "name": "fire_management",
+      "label": "Fire Management"
+    },
+    {
+      "name": "monitoring",
+      "label": "Ecological Monitoring"
+    },
+    {
+      "name": "business_skills",
+      "label": "Small Business/Enterprise Skills"
+    },
+    {
+      "name": "carbon_markets",
+      "label": "Carbon Market/Trading Knowledge"
+    },
+    {
+      "name": "gis_gps",
+      "label": "GIS/GPS Technology Use"
+    },
+    {
+      "name": "record_keeping",
+      "label": "Financial/Project Record Keeping"
+    },
+    {
+      "name": "leadership",
+      "label": "Community Leadership/Organizing"
+    },
+    {
+      "name": "other",
+      "label": "Other"
+    }
+  ],
+  "job_potential": [
+    {
+      "name": "1_10",
+      "label": "1-10 jobs"
+    },
+    {
+      "name": "11_50",
+      "label": "11-50 jobs"
+    },
+    {
+      "name": "51_100",
+      "label": "51-100 jobs"
+    },
+    {
+      "name": "100_plus",
+      "label": "100+ jobs"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "gender_balance": [
+    {
+      "name": "mostly_men",
+      "label": "Mostly Male Participants"
+    },
+    {
+      "name": "mostly_women",
+      "label": "Mostly Female Participants"
+    },
+    {
+      "name": "balanced",
+      "label": "Gender Balanced"
+    },
+    {
+      "name": "women_led",
+      "label": "Women-Led"
+    },
+    {
+      "name": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "fire_risk": [
+    {
+      "name": "low",
+      "label": "Low (rare fires)"
+    },
+    {
+      "name": "moderate",
+      "label": "Moderate (occasional fires)"
+    },
+    {
+      "name": "high",
+      "label": "High (frequent fires)"
+    },
+    {
+      "name": "very_high",
+      "label": "Very High (annual/severe fires)"
+    }
+  ],
+  "restoration_challenges": [
+    {
+      "name": "tenure_insecurity",
+      "label": "Land Tenure Insecurity"
+    },
+    {
+      "name": "funding",
+      "label": "Insufficient Funding"
+    },
+    {
+      "name": "capacity",
+      "label": "Lack of Technical Capacity"
+    },
+    {
+      "name": "water_scarcity",
+      "label": "Water Scarcity/Drought"
+    },
+    {
+      "name": "grazing_pressure",
+      "label": "Livestock Grazing Pressure"
+    },
+    {
+      "name": "invasive_species",
+      "label": "Invasive Species"
+    },
+    {
+      "name": "fire",
+      "label": "Uncontrolled Fire"
+    },
+    {
+      "name": "mining",
+      "label": "Mining/Extractive Activities"
+    },
+    {
+      "name": "community_conflict",
+      "label": "Community Conflict"
+    },
+    {
+      "name": "climate_change",
+      "label": "Climate Change Impacts"
+    },
+    {
+      "name": "seed_availability",
+      "label": "Indigenous Seed Availability"
+    },
+    {
+      "name": "other",
+      "label": "Other"
+    }
+  ],
+  "invasive_threats": [
+    {
+      "name": "acacia_mearnsii",
+      "label": "Black Wattle (Acacia mearnsii)"
+    },
+    {
+      "name": "acacia_dealbata",
+      "label": "Silver Wattle (Acacia dealbata)"
+    },
+    {
+      "name": "acacia_saligna",
+      "label": "Port Jackson (Acacia saligna)"
+    },
+    {
+      "name": "eucalyptus",
+      "label": "Eucalyptus/Gum Trees"
+    },
+    {
+      "name": "pine",
+      "label": "Pine Species (Pinus)"
+    },
+    {
+      "name": "lantana",
+      "label": "Lantana (Lantana camara)"
+    },
+    {
+      "name": "prickly_pear",
+      "label": "Prickly Pear (Opuntia)"
+    },
+    {
+      "name": "parthenium",
+      "label": "Parthenium (Parthenium hysterophorus)"
+    },
+    {
+      "name": "chromolaena",
+      "label": "Chromolaena (Chromolaena odorata)"
+    },
+    {
+      "name": "sesbania",
+      "label": "Red Sesbania (Sesbania punicea)"
+    },
+    {
+      "name": "triffid_weed",
+      "label": "Triffid Weed (Chromolaena)"
+    },
+    {
+      "name": "other",
+      "label": "Other (Specify)"
+    }
+  ]
+}
